@@ -26,7 +26,7 @@ Open the Vite URL (usually `http://localhost:5173`). FastAPI docs are at `http:/
 docker compose up --build
 ```
 
-Frontend at `http://localhost:8080`; API health check at `http://localhost:8000/api/health`. Docker Compose uses local mock data only.
+Frontend at `http://localhost:8080`; API health check at `http://localhost:8000/api/health`. Docker Compose uses local mock data only. GitHub Actions runs backend tests and the frontend production build on pushes and pull requests and on alternate days through 10 Dec 2027; scheduled runs do not generate commits or PRs.
 
 ## Project structure
 
